@@ -1,18 +1,20 @@
 {
   "name": "kimmunje-homepage",
   "version": "1.0.0",
-  "description": "AI 교육 전문가 김문정의 디지털 명함 홈페이지",
+  "description": "김문정(배움의 달인) 공식 프로필. AI 에이전트·업무 자동화 전문가, 주식회사 달인랩 대표.",
   "main": "index.html",
   "scripts": {
     "start": "npx serve .",
     "dev": "npx serve . -l 3000",
-    "build": "mkdir -p public && cp index.html public/index.html && cp -R assets public/assets && cp profile.jpg public/profile.jpg",
+    "build": "mkdir -p public && cp index.html public/index.html && cp -R assets public/assets && cp profile.jpg public/profile.jpg && cp profile.svg public/profile.svg && cp og-image.png public/og-image.png && cp robots.txt public/robots.txt && cp sitemap.xml public/sitemap.xml && cp llms.txt public/llms.txt",
     "deploy": "vercel --prod"
   },
   "keywords": [
     "AI",
     "교육",
-    "교사",
+    "배움의 달인",
+    "업무 자동화",
+    "AI 에이전트",
     "에듀테크",
     "김문정",
     "portfolio",
@@ -20,7 +22,7 @@
   ],
   "author": "김문정 (Kim Moon Jung)",
   "license": "MIT",
-  "homepage": "https://kimmunje-homepage.vercel.app",
+  "homepage": "https://moonjung.kim",
   "repository": {
     "type": "git",
     "url": "https://github.com/kimmunje/kimmunje-homepage.git"
