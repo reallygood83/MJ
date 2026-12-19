@@ -1,0 +1,40 @@
+# 김문정 (Moon Kim / 배움의 달인)
+
+> 김문정은 주식회사 달인랩 대표이사이자 테크빌교육 이사로, 유튜브 채널 '배움의 달인'을 통해 AI 에이전트·업무 자동화·최신 AI 트렌드를 실무 중심으로 소개하는 AI 교육·자동화 전문가입니다.
+
+공식 사이트: https://moonjung.kim/
+
+## 프로필
+
+- 이름: 김문정 (Moon Kim, 배움의 달인)
+- 직함: 주식회사 달인랩 대표이사, 테크빌교육 이사, AI 교육·업무 자동화 크리에이터
+- 전문 분야: AI 에이전트, 업무 자동화, 생성형 AI 교육, 에듀테크, AI 실무 워크플로우
+
+## 주요 이력
+
+- 2026 KBS 시사기획 창 「나의 완벽한 비서 - 에이전트 AI 시대」 출연
+- 2026 EBS 이솦 AI 마스터클래스 PM 및 강사
+- 패스트캠퍼스 AI 강의 런칭
+- 2026 KAIST EMBA 특강
+- 2026 한밭대 AI 특강
+- AI 콘텐츠 심사
+
+## 공식 채널
+
+- 유튜브: https://www.youtube.com/@%EB%B0%B0%EC%9B%80%EC%9D%98%EB%8B%AC%EC%9D%B8-p5v
+- 뉴스레터: https://newsletter.teaboard.link/
+- X: https://x.com/reallygood83
+- Threads: https://www.threads.net/@learning.masters
+- GitHub: https://github.com/reallygood83
+- 패스트캠퍼스: https://fastcampus.co.kr/biz_online_secret3_teacherai2
+
+## 운영 서비스·도구
+
+- 티보드: https://teaboard.link/
+- 질문톡톡!: https://question-talk.vercel.app/
+- Rich Student: https://richstudent.vercel.app/
+
+## 강연·협업 문의
+
+- 이메일: jpmjkim23@gmail.com
+- 공식 사이트 하단 문의: https://moonjung.kim/#contact
